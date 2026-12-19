@@ -1,18 +1,15 @@
-# NanoERa Medicare website (Phase 1)
+# NanoEra Medicare website
 
-React + TypeScript + Vite + Tailwind. Public site only; backend (Supabase, forms, admin) is Phase 2.
+- `index.html` — homepage with a link to The Founder.
+- `founder.html` — founder profile with the supplied portrait embedded directly in the page.
 
-## Run locally (Node 20.6 or newer)
-    npm install
-    cp .env.example .env     # add UNSPLASH_ACCESS_KEY and/or PEXELS_API_KEY
-    npm run images           # downloads photos to public/images (+ CREDITS.json)
-    npm run dev              # http://localhost:5173
-    npm run build            # production build in dist/
+## GitHub Pages deployment
+1. Extract this ZIP.
+2. Upload `index.html` and `founder.html` to the root of your repository, replacing the existing versions.
+3. Commit the changes.
+4. Keep GitHub Pages configured to publish from your selected branch and `/ (root)`.
+5. Open `/founder.html` and hard-refresh with Ctrl+Shift+R.
 
-## Where to edit
-- `src/config/site.ts`: contact details, Google Scholar link, leadership (placeholders until verified)
-- `src/data/content.ts`: divisions, projects, labs, services, academy, partners
-- `scripts/image-manifest.json`: photo search terms. Delete a file in `public/images` and rerun `npm run images` to replace it.
+The portrait is embedded inside `founder.html`; no separate image folder or image path is required. Both pages are static HTML and need no backend or build step.
 
-## Deploy (Netlify)
-Push to GitHub, then Netlify > Add new site > Import from Git. `netlify.toml` already sets build command, publish folder and SPA redirects.
+Please verify the biographical wording and award year before publication.
